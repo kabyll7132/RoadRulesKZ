@@ -1,0 +1,16 @@
+# Құпия конфигурация файлдары
+config.php
+mail_config.php
+
+# VS Code және Visual Studio уақытша файлдары
+.vs/
+.vscode/
+
+# Жүктелген файлдар
+uploads/*
+!uploads/.gitkeep
+
+# Құпия және уақытша файлдар
+.env
+.env.*
+*.log

@@ -1,0 +1,1 @@
+</div><footer>© <?=date('Y')?> RoadRules KZ · Learn safely, drive confidently.</footer></main></body></html>

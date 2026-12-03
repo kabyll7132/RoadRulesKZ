@@ -1,0 +1,1 @@
+<?php require 'config.php';check_csrf();if(in_array($_POST['lang']??'', ['KZ','RU','EN']))$_SESSION['lang']=$_POST['lang'];header('Location:'.($_SERVER['HTTP_REFERER']??'index.php'));
